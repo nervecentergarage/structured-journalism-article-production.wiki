@@ -13,6 +13,7 @@
 13. Having to create two Docker images to run the application and the worker caused an issue with the connection to MongoDB. This was solved by initializing the MongoDB in the context of the Docker image of the worker.
 
 ![API_Docker_Heroku](https://github.com/nervecentergarage/structured-journalism-article-production/blob/main/Documentation/Solution/API_Docker_Heroku.png?raw=true)
+
 Current Flask Heroku application workflow
 
 - The deployment is done through Github Actions through docker.yml. This pushes two Docker images. One for the web application and one for the worker. Once deployed, the web application will send jobs to the Job Queue. Once enqueued, jobs will be sent to the worker to perform. This allows us to avoid the timeout issue faced with Heroku
