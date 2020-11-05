@@ -1,0 +1,5 @@
+* Overall design was difficult at a stage, we split into various individual parts and spent time on each part individually which helped us achieve the overall design.
+* DBMS model was achieved by using ID's for each section of the flow, Articles and snippets each have ID's individually and they increase regularly. This helps us in identifying the articles at any later point of time.
+* Topic clustering was made using LDA, and the number of clusters can be optimized by running the algorithm at various points and checking for scores, topics will be calculated for each run and will then be matching with existing topics to eliminate the duplicates
+* Along with topics, summarizer, sentiment score is also implemented in pipeline
+* A separate api endpoint is given out for automation team which accepts key words and returns a json in format required.
