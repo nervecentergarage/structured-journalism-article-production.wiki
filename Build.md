@@ -5,4 +5,4 @@
 * Snippets to map with previous articles was also important to eliminate the duplicity issues. This was implemented using similarity method.
 * Flow was tweaked a bit to introduce the category importance as a filter, which when passed through each category first and formed snippets then.
 * Deployment was also been challenging, faced many issues with Heroku, solved them accordingly.
-* Similarity checker was iterating over many times for more time as there were many combinations to check, so needs improvement in this area
+* Similarity checker was iterating over many times for more time as there were many combinations to check, so descoped a bit of this functionality
